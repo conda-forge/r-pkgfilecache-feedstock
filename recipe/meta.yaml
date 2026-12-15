@@ -3,7 +3,7 @@
 
 package:
   name: r-pkgfilecache
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: de45d199acf11e7d0993803401bdebffa5204a798a2bbd6fc85f29c4bb1b83d3
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
